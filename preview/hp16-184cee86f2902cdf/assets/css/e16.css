@@ -1,0 +1,16 @@
+/* 16番の絵（軽貨物のページだけに効く） */
+.page-hero.bizhero-keika{background:#fff!important;border-bottom:1px solid #e8e4dd}
+.bizhero-keika h1{color:#1a1714!important;text-shadow:none!important}
+.bizhero-keika p{color:#3b3630!important;text-shadow:none!important}
+.page-hero.bizhero-keika .eyebrow{color:#1a1714!important}
+.bizhero-keika::before{background-image:url(../img/kei-hero.jpg)!important;background-position:100% 55%!important}
+.page-hero.bizhero-keika::after{background:linear-gradient(90deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.4) 40%,rgba(255,255,255,0) 54%)!important}
+.bizhero-keika .partner-badge,.bizhero-keika .partner-badge *{color:#1a1714!important;text-shadow:none!important}
+.bizhero-keika .partner-badge{background:#fff!important;border-color:#1a1714!important}
+.bizhero-keika .pb-mark{color:#fff!important}
+.bizhero-keika .sibling-tabs a:not(.current){color:#1a1714!important;border-color:#1a1714!important;background:#fff!important}
+.f16{width:100%;aspect-ratio:520/380;object-fit:contain;display:block;margin:12px 0 0}
+@media(max-width:760px){
+.hero-inner{padding-right:28px!important}
+.page-hero.bizhero-keika::before{background-size:205% auto!important;background-repeat:no-repeat!important;background-position:100% 100%!important}
+.page-hero.bizhero-keika>.wrap{padding-bottom:78vw!important}.page-hero.bizhero-keika::after{background:none!important}}
